@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Video Platform</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #222;
+        }
+
+        header {
+            background: #1f1f1f;
+            color: white;
+            padding: 20px 40px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #aaa;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        h1 {
+            margin-bottom: 30px;
+        }
+
+        .videos {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .video-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        .video-preview {
+            height: 180px;
+            background: #ddd;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            color: #777;
+        }
+
+        .video-info {
+            padding: 20px;
+        }
+
+        .video-title {
+            margin-bottom: 10px;
+        }
+
+        .video-description {
+            color: #666;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding: 20px;
+            color: #888;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        Video Platform
+    </div>
+
+    <nav>
+        <a href="/">Главная</a>
+        <a href="/upload">Загрузить видео</a>
+    </nav>
+
+</header>
+
+
+<main>
+
+    <h1>Последние видео</h1>
+
+    <div class="videos">
+
+        <div class="video-card">
+
+            <div class="video-preview">
+                Превью видео
+            </div>
+
+            <div class="video-info">
+
+                <h2 class="video-title">
+                    Первое видео
+                </h2>
+
+                <p class="video-description">
+                    Описание первого видео
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="video-card">
+
+            <div class="video-preview">
+                Превью видео
+            </div>
+
+            <div class="video-info">
+
+                <h2 class="video-title">
+                    Второе видео
+                </h2>
+
+                <p class="video-description">
+                    Описание второго видео
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="video-card">
+
+            <div class="video-preview">
+                Превью видео
+            </div>
+
+            <div class="video-info">
+
+                <h2 class="video-title">
+                    Третье видео
+                </h2>
+
+                <p class="video-description">
+                    Описание третьего видео
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</main>
+
+
+<footer>
+    Video Platform
+</footer>
+
+</body>
+</html>
